@@ -24,6 +24,7 @@ The dashboard provides a visual overview of:
 ## Dataset
 
 - **File:** [Practical Test - Hormuud Transactions 2026.xlsx](Practical%20Test%20%E2%80%93%20Hormuud%20Transactions%202026.xlsx)
+- **OneDrive download:** [Download the workbook](https://1drv.ms/x/c/7d1a4947fc3a0625/IQAJfG8wPJ-wTZ47sX_L4AJoAYK_D0FAtWueZ-5OpzBsnE4?e=xOUG7Y)
 - **Format:** Microsoft Excel workbook
 - **Period:** 2026
 - **Organization:** Hormuud
